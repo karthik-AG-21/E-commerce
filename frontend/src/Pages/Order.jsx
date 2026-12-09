@@ -210,7 +210,7 @@ function Orders() {
                                                     product.title ??
                                                     "Product unavailable";
 
-                                                const image =
+                                                const image = product?.thumbnail?.url|| 
                                                     product.images?.[0] ||
                                                     product.thumbnail ||
                                                     "";

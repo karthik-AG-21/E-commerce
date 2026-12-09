@@ -36,6 +36,7 @@ function ProductDetails() {
     const finalPrice = price - discountAmount;
 
     const image =
+        data?.thumbnail?.url|| 
         data?.images?.[2] ||
         data?.images?.[1] ||
         data?.images?.[0] ||
